@@ -1,6 +1,7 @@
-[Tas](http://www.edsl.net/) is set up by Alan Jones, Sue Pavey(responsible for T3D 3D modeler) and Duncan (TBD building designer) and it is amazing for over 15 years all of them still there running company.
+[Tas](http://www.edsl.net/) is set up by Alan Jones <alan@edsl.net>, Sue Pavey <sue@edsl.net>(responsible for T3D 3D modeler) and Ian Highton <ian@edsl.net> (TBD building designer) and it is amazing for over 15 years all of them still there running company.
 
 It is written in C++ and is currently only believable in 32bit version. 
 Therefore fully inegrated from VBA Excel, C# Revit, Dynamo etc...
 
-They are very collaborative and already implemented many functions for me so if you are missing anything from code or capability please ask: Michal Dengusiak and hopefully we can get missing puzzles working.  
+Head of development is Duncan MacArthur <duncan@edsl.net> and he is best person to request new feature and functions. 
+I will remain main contact with TAS to allow close loop between BHoM and TAS. So if you are missing anything from code or capability please post on GitHub  [here](https://github.com/BuroHappoldEngineering/TAS_Toolkit/issues/2) hopefully we can get missing puzzles working ASAP. 
