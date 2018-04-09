@@ -17,7 +17,7 @@ TBD Surface Types
 "14 - Door";   
 "15 - Frame";   
 "16 - Curtain Wall";   
-"17 - xxxxxcrushesxxxx";   
+"17 - xxxxxcrushesxxxx";  Null Element 
 "18 - Solar/PV panel";   
 "19 - Exposed Floor";   
 "20 - Vehicle Door";  
