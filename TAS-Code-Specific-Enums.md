@@ -21,3 +21,7 @@ TBD Surface Types
 "18 - Solar/PV panel";   
 "19 - Exposed Floor";   
 "20 - Vehicle Door";  
+
+Ib TAS object numbering starts from:
+
+Zone Surfaces, Internal Conditions start from 0 
