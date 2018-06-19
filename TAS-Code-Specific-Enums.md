@@ -24,5 +24,5 @@ TBD Surface Types
 
 In TAS object numbering starts from:
 
-- Zone Surfaces, Construction Internal Conditions start from 0 
-- Materials start from 1 
+- Zone Surfaces, Construction Internal Conditions, TBD Zones, start from 0 
+- Materials, T3D Zones, TSD Zones, start from 1 
