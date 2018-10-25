@@ -6,7 +6,7 @@ We have following types:
 4. Ground - touching ground no solar gain
 
 
-![Surfaces Types](https://user-images.githubusercontent.com/26113670/47507925-0b733500-d86b-11e8-8119-a3b944de72b9.png)
+![Surfaces Types](https://user-images.githubusercontent.com/26113670/47509442-05328800-d86e-11e8-9c92-301dfd1effd0.png)
 
 Const tbdExposed = 1   
     Member of TBD.SurfaceType   
