@@ -7,3 +7,15 @@ We have following types:
 
 
 ![Surfaces Types](https://user-images.githubusercontent.com/26113670/47507925-0b733500-d86b-11e8-8119-a3b944de72b9.png)
+
+Const tbdExposed = 1   
+    Member of TBD.SurfaceType   
+Const tbdGround = 0   
+    Member of TBD.SurfaceType   
+Const tbdInternal = 2   
+    Member of TBD.SurfaceType   
+Const tbdLink = 3   
+    Member of TBD.SurfaceType  
+Const tbdNullLink = 4   
+    Member of TBD.SurfaceType  
+
