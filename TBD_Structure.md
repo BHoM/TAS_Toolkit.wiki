@@ -3,19 +3,19 @@
 * Building
 * Zone
 * ZoneSurfaces
-      Number
-      Orientation
-      GUID
-      Area
-      BuildingElement.Name
+      Number   
+      Orientation   
+      GUID   
+      Area  
+      BuildingElement.Name   
 * RoomSurfaces
-      Area
-      Perimeter
-      Face
-      Polygon
-      Hole
+      Area   
+      Perimeter   
+      Face   
+      Polygon   
+      Hole   
 * Polygon
-      Point
+      Point  
 * Point
 
 
