@@ -31,4 +31,9 @@
       Point  
 * Point
 
+Here is explanation about Constructions:
+each ZoneSurfaces  -  have assigned Building Element
+* Building Element (only 1 per building element .ghost it is null)
+* Construction 
+* Material Layers
 
