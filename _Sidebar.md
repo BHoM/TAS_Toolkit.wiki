@@ -1,9 +1,9 @@
 # Overview
 [Home](Home)
 
-[What is TAS?](What is TAS?)
+[Local test](Local-test)
 
-[Getting Started] (Getting Started)
+[Getting Started](Getting Started)
 
 # TAS Toolkit
 [Building Results] (Building Results)
