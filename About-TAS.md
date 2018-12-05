@@ -1,7 +1,13 @@
-[Tas](http://www.edsl.net/) is set up by Alan Jones <alan@edsl.net>, Sue Pavey <sue@edsl.net>(responsible for T3D 3D modeler) and Ian Highton <ian@edsl.net> (TBD building designer) and it is amazing for over 15 years all of them still there running company.
+[Tas](http://www.edsl.net/) was set up by Alan Jones, Sue Pavey (responsible for T3D 3D modeler) and Ian Highton(TBD building designer) who have been running the company for 15 years and are still going.
 
 It is written in C++ and is currently available in 32bit version. 
-It is fully integrated from VBA Excel, C# so perfect match with Revit, Dynamo, Grasshoper etc...
+It is fully integrated from VBA Excel, C# so corresponds well with Revit, Dynamo, Grasshoper etc...
 
-Head of development is Duncan MacArthur <duncan@edsl.net> and he is best person to request new feature and functions. 
-I will remain main contact with TAS to allow close loop between BHoM and TAS. So if you are missing anything from code or capability please post on GitHub  [here](https://github.com/BuroHappoldEngineering/TAS_Toolkit/issues/2) hopefully we can get missing puzzles working ASAP. 
+The head of development is Duncan MacArthur (best contact for new feature/function requests).
+Michal Dengusiak will remain the main contact with TAS to allow close collaboration between BHoM and TAS. If you find anything missing anything from code or functionality please post on GitHub [here](https://github.com/BuroHappoldEngineering/TAS_Toolkit/issues/2) and hopefully we can get any missing pieces working ASAP. 
+
+# Contacts: 
+Alan Jones (<alan@edsl.net>)
+Sue Pavey (<sue@edsl.net>)
+Ian Highton (<ian@edsl.net>)
+Duncan MacArthur (<duncan@edsl.net>)
