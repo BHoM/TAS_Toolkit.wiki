@@ -3,12 +3,11 @@
 
 [What is TAS?](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/What-is-TAS%3F)
 
-[Getting Started](Getting Started)
+[Getting Started](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/Getting-Started)
 
 # TAS Toolkit
-[Building Results] (Building Results)
+[Building Results](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/Building-Results)
 
-[Zone Results](Zone Results)
+[Zone Results](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/Zone-Results)
 
-[Surface Results](Surface Results)
-
+[Surface Results](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/Surface-Results)
