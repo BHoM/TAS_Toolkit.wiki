@@ -15,3 +15,9 @@
 [TBD Structure](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TBD_Structure)
 
 [TSD Structure](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TSD_Structure)
+
+# Other
+ [About TAS](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/About-TAS)
+
+[Updates](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TAS_Toolkit-Repair-script-To-do-list)
+
