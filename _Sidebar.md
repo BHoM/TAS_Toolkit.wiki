@@ -1,12 +1,14 @@
 # Overview
-[What is TAS?](Quick-start)
+[Home] 
 
-[Getting Started](Browser-benefits)
+[What is TAS?](What is TAS?)
+
+[Getting Started](Getting Started)
 
 # TAS Toolkit
-[Building Results](Interfaces)
+[Building Results](Building Results)
 
-[Zone Results](XML-specification)
+[Zone Results](Zone Results)
 
-[Surface Results](Test_create-tool)
+[Surface Results](Surface Results)
 
