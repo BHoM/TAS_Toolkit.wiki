@@ -11,3 +11,7 @@
 [Zone Results](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/Zone-Results)
 
 [Surface Results](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/Surface-Results)
+
+[TBD Structure](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TBD_Structure)
+
+[TSD Structure](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TSD_Structure)
