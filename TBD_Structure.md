@@ -37,3 +37,22 @@ each ZoneSurfaces  -  have assigned Building Element
 * Construction 
 * Material Layers
 
+**Victoria I added enums for Profiles...pelase place this in correct place**
+
+Enums for Internal Gain - Profiles
+
+            ((int)TBD.Profiles.ticI);       // Infiltration
+            ((int)TBD.Profiles.ticV);       // Ventilation
+            ((int)TBD.Profiles.ticLG);      // Lighting Gain
+            ((int)TBD.Profiles.ticOSG);     // Occupancy Sensible Gain
+            ((int)TBD.Profiles.ticOLG);     // Occupancy Latent Gain
+            ((int)TBD.Profiles.ticESG);     // Equipment Sensible Gain
+            ((int)TBD.Profiles.ticELG);     // Equipment Latent Gain
+            ((int)TBD.Profiles.ticCOG);     // Polutant Generation
+
+Enums for Thermostat - Profiles
+
+            ((int)TBD.Profiles.ticUL);       // Temperature Upper Limit
+            ((int)TBD.Profiles.ticLL);       // Temperature Lower Limit
+            ((int)TBD.Profiles.ticHUL);      // Humidity Upper Limit
+            ((int)TBD.Profiles.ticHLL);      // Humidity Lower Limit
