@@ -16,7 +16,7 @@
 
 [TSD Structure](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TSD_Structure)
 
-[TAS Specific Enums](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TAS_Code_Specific_Enums)
+[TAS Specific Enums](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TAS-Code-Specific-Enums)
 
 # Other
  [About TAS](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/About-TAS)
