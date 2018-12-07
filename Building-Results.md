@@ -1,68 +1,67 @@
-This section contains the total loads over all zones which have been output, and the parameters for outside conditions.
-
+This section contains the building result variables that give total load over all output zones, and the parameters for outside conditions.
  
 
 **Heating Profile**
 
-The total heating load over all outputted zones in the building, irrespective of output selection. It is displayed in Watts.
+The total heating load over all output zones in the building, irrespective of output selection [Unit: Watts].
 
  
 
 **Cooling Profile**
 
-The total cooling load over all outputted zones in the building, irrespective of output selection. It is displayed in Watts.
+The total cooling load over all output zones in the building, irrespective of output selection [Unit: Watts].
 
  
 
 **Latent Addition Profile**
 
-The latent addition load over all outputted zones in the building, irrespective of output selection. It is displayed in Watts.
+The latent addition load over all output zones in the building, irrespective of output selection [Unit: Watts].
 
  
 
 **Latent Removal Profile**
 
-The latent removal load over all outputted zones in the building, irrespective of output selection. It is displayed in Watts.
+The latent removal load over all output zones in the building, irrespective of output selection [Unit: Watts].
 
  
 
 **Global Radiation**
 
-Total solar radiation intensity on a horizontal plane measured in Watts per square metre.
+Total solar radiation intensity on a horizontal plane [Unit: Watts per square metre].
 
  
 
 **Diffuse Radiation**
 
-Diffuse sky radiation intensity on a horizontal plane measured in Watts per square metre.
+Diffuse sky radiation intensity on a horizontal plane [Unit: Watts per square metre].
 
  
 
 **Cloud Cover**
 
-A number varying from 0 for a clear sky to 1 for overcast conditions.
+A number between 0 and 1, where 0 indicates clear sky and 1 indicates overcast conditions.
 
  
 
 **External Temperature**
 
-The outside dry bulb air temperature as read from the model's weather data. It is displayed in degrees centigrade.
+The outdoor dry-bulb air temperature as read from the model's weather data [Unit: degrees Centigrade]
 
  
 
 **External Humidity**
 
-The outside's relative humidity as read from the model's weather data. It is displayed as a percentage.
+The outdoor relative humidity as read from the model's weather data. [Unit: %]
 
  
 
 **Wind Speed**
 
-The wind speed measured in metres per second at a height of 10 meters above the ground
+The wind speed at a height of 10 meters above the ground [Unit: meters per second]
 
  
 
 **Wind Direction**
 
-The direction from which the wind blows (degrees east of north).
+The direction from which the wind blows [Unit: degrees East of North].
 
