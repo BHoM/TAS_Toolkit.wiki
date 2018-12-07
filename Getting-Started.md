@@ -6,4 +6,8 @@ TAS toolkit allows users to import building and simulation data from TAS into an
 
 * UI of your choice e.g. Revit(2018)/Dynamo, Rhino/Grasshopper
 
+# How to load TAS toolkit?
+_In progress..._
+
+
 
