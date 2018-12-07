@@ -1,26 +1,27 @@
-The section contains parameters for individual zones, such as temperature, humidity, air flow and loads. It will output a result for each zone that you've selected in the output selection.
- 
+This section contains parameters for individual zones, such as temperature, humidity, air flow and loads. the zone result output will correspond to the selected output zones. 
+
 
 **Dry Bulb Temperature**
 
-The zone's dry-bulb air temperature, measured in degrees Celsius.
+The zone's dry-bulb air temperature [Unit: Celsius].
 
  
 **Mean Radiant Temperature**
 
-Mean radiant temperature (MRT) is a measure of an occupant's perception of the radiant temperature in the zone. MRT is calculated as a weighted average of the zone's surface temperatures, modified by the effects of radiant gains (plant, incidental gains and the diffuse component of solar gain). It is displayed in degrees Celsius. For more details on how it is calculated, see the Theory manual.
+Mean radiant temperature (MRT) is a measure of an occupant's perception of the radiant temperature in the zone. MRT is calculated as a weighted average of the zone's surface temperatures, modified by the effects of radiant gains (plant, incidental gains and the diffuse component of solar gain) [Unit: degrees Celsius].
 
  
 **Resultant Temperature**
 
-An average of the dry-bulb temperature and the mean radiant temperature. It is displayed in degrees Celsius.
+An average of the dry-bulb temperature and the mean radiant temperature [Unit: degrees Celsius]
 
  
 **Sensible Load**
 
-The total power input from the plant (including both radiant and convective portions), measured in Watts. If the value is positive, then it is a heating load. If it is negative, then it is a cooling load.
+The total power input from the plant (including both radiant and convective portions). If the value is positive, then it is a heating load. If it is negative, then it is a cooling load [Unit: Watts].
 
- 
+
+
 **Heating Load**
 
 The total heating demand for the zone. It is measured in Watts.
@@ -43,83 +44,78 @@ This is the sensible power input from the lights, measured in Watts. It includes
  
 **Infiltration Ventilation Gain**
 
-Represents the heat gained (or, if negative, lost) by the zone due to the exchange of air between the zone and the external environment. This air exchange may arise from air flows specified under Infiltration or Ventilation in the Internal Conditions, from specified Air Movement, or from Aperture Flows. It is measured in Watts.
+Represents the heat gained (or lost, if a negative value) by the zone due to the exchange of air between the zone and the external environment. This air exchange may arise from air flows specified under Infiltration or Ventilation in the Internal Conditions, from specified Air Movement, or from Aperture Flows [Unit: Watts].
 
  
 **Air Movement Gain**
 
-Represents heat gained via inter-zone air flows, arising from specified Air Movement flows and Aperture flows. It is measured in Watts.
+Represents heat gained via inter-zone air flows, arising from specified Air Movement flows and Aperture flows [Unit: Watts]
 
  
 **Building Heat Transfer**
 
-Represents the sum of heat gains from two sources: 
+Represents the sum of heat gains from two sources [Unit: Watts]: 
 
 Heat entering the zone from a link, null link or internal building component. 
 Heat released into the zone which has been temporarily stored in the air (positive when the air temperature is falling, negative when it is rising). 
- 
 
-The building heat transfer is measured in Watts.
-
- 
 
 **External Conduction Opaque**
 
-This is the heat gained through the inside surfaces of opaque components exposed to the outside or touching the ground. It is measured in Watts.
+This is the heat gained through the inside surfaces of opaque components exposed to the outside or touching the ground [Unit: Watts].
 
- 
+
 
 **External Conduction Glazing**
 
-This is the heat gained through the inside surfaces of exposed transparent components. It is measured in Watts.
+This is the heat gained through the inside surfaces of exposed transparent components [Unit: Watts].
 
  
 
 **Occupant Sensible Gain**
 
-This is the sensible power input from the occupants measured in Watts. It includes both radiant and convective portions.
+This is the sensible power input from the occupants. It includes both radiant and convective portions [Unit: Watts]
 
  
 
 **Equipment Sensible Gain**
 
-This is the sensible power input from the equipment measured in Watts. It includes both radiant and convective portions.
+This is the sensible power input from the equipment. It includes both radiant and convective portions [Unit: Watts]
 
  
 
 **Humidity Ratio**
 
-The zone's humidity measured in grams of water per kilogram of air.
+The zone's humidity [Unit: grams of water per kilogram of air].
 
  
 
 **Relative Humidity**
 
-The zone's relative humidity. It is displayed as a percentage.
-
+The zone's relative humidity [Unit: %]
  
 
 **Occupancy Latent Gain**
 
-This is the latent load from the occupants, it is measured in Watts.
+This is the latent load from the occupants [Unit: Watts]
 
  
 
 **Equipment Latent Gain**
 
-This is the latent load from the equipment, it is measured in Watts.
+This is the latent load from the equipment [Unit: Watts]
 
  
 
 **Latent Load**
 
-The zone's latent demand, measured in Watts. The latent load will be positive when moisture is being added to the zone, and negative when it is being removed.
+The zone's latent demand. The latent load will be positive when moisture is being added to the zone, and negative when it is being removed [Unit: Watts].
 
  
 
 **Latent Removal Load**
 
-The amount of latent load needed to achieve the zone's humidity upper limit. It is measured in Watts.
+The amount of latent load needed to achieve the zone's humidity upper limit [Unit: Watts].
 
  
 
