@@ -1,4 +1,4 @@
-[Tas](http://www.edsl.net/) was set up by Alan Jones, Sue Pavey (responsible for T3D 3D modeler) and Ian Highton(TBD building designer) who have been running the company for 15 years and are still going.
+[TAS](http://www.edsl.net/) was set up by Alan Jones, Sue Pavey (responsible for T3D 3D modeler) and Ian Highton(TBD building designer) who have been running the company for 15 years now.
 
 It is written in C++ and is currently available in 32bit version. 
 It is fully integrated from VBA Excel, C# so corresponds well with Revit, Dynamo, Grasshoper etc...
