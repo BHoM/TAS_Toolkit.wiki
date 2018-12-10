@@ -3,7 +3,7 @@ This section contains parameters for individual zones, such as temperature, humi
 
 **Dry Bulb Temperature**
 
-The zone's dry-bulb air temperature [Unit: Celsius].
+The zone's dry-bulb air temperature [Unit: degrees Celsius].
 
  
 **Mean Radiant Temperature**
@@ -24,22 +24,21 @@ The total power input from the plant (including both radiant and convective port
 
 **Heating Load**
 
-The total heating demand for the zone. It is measured in Watts.
-
+The total heating demand for the zone [Unit: Watts].
  
 **Cooling Load**
 
-The total cooling demand for the zone. It is measured in Watts.
+The total cooling demand for the zone [Unit: Watts].
 
  
 **Solar Gain**
 
-The sum of the surface solar gains for all the surfaces facing into the zone.  It is measured in Watts.
+The sum of the surface solar gains for all the surfaces facing into the zone [Unit: Watts].
 
  
 **Lighting Gain**
 
-This is the sensible power input from the lights, measured in Watts. It includes both radiant and convective portions.
+This is the sensible power input from the lights. It includes both radiant and convective portions [Unit: Watts].
 
  
 **Infiltration Ventilation Gain**
@@ -54,10 +53,9 @@ Represents heat gained via inter-zone air flows, arising from specified Air Move
  
 **Building Heat Transfer**
 
-Represents the sum of heat gains from two sources [Unit: Watts]: 
+Represents the sum of heat gains from two sources: 
 
-Heat entering the zone from a link, null link or internal building component. 
-Heat released into the zone which has been temporarily stored in the air (positive when the air temperature is falling, negative when it is rising). 
+Heat entering the zone from a link, null link or internal building component and heat released into the zone which has been temporarily stored in the air (positive when the air temperature is falling, negative when it is rising)  [Unit: Watts].
 
 
 **External Conduction Opaque**
@@ -121,56 +119,58 @@ The amount of latent load needed to achieve the zone's humidity upper limit [Uni
 
 **Latent Addition Load**
 
-The amount of latent load needed to achieve the zone's humidity lower limit. It is measured in Watts.
+The amount of latent load needed to achieve the zone's humidity lower limit [Unit: Watts].
 
  
 
 **Vapour Pressure**
 
-The vapour pressure for the zone, measured in Newtons per square metre.
+The vapour pressure for the zone [Unit: Newtons per square metre].
 
  
 
 **Aperture Flow In**
 
-The total amount of air flowing into the zone through the selected apertures. This is measured in kilograms per second. To use this option you must use an output selection that contains both the zone and the aperture surfaces within the zone. If you only select the zone and not the aperture, you will not see any air flow.
+The total amount of air flowing into the zone through the selected apertures, To use this option you must use an output selection that contains both the zone and the aperture surfaces within the zone. If you only select the zone and not the aperture, you will not see any air flow [Unit: kilograms per second].
 
  
 
 **Aperture Flow Ou**t
 
-The total amount of air flowing out of the zone via the selected apertures. This is measured in kilograms per second. To use this option you must use an output selection that contains both the zone and the aperture surfaces contained within in that zone. If you only select the zone and not the aperture, you will not see any air flow.
+The total amount of air flowing out of the zone via the selected apertures. To use this option you must use an output selection that contains both the zone and the aperture surfaces contained within in that zone. If you only select the zone and not the aperture, you will not see any air flow [Unit: kilograms per second].
 
  
 
 **Infiltration**
 
-The fresh air infiltration (leakage) into the zone, expressed in kilograms per second.
+The fresh air infiltration (leakage) into the zone [Unit: kilograms per second].
 
  
 
 **Ventilation**
 
-The fresh air which enters the zone via a mechanical ventilation system, expressed in kilograms per second.
+The fresh air which enters the zone via a mechanical ventilation system [Unit: kilograms per second].
 
  
 
 **IZAM In**
 
-The air entering the room via inter-zone air movement, expressed in kilograms per second.
+The air entering the room via inter-zone air movement [Unit: kilograms per second].
 
  
 **IZAM Out**
 
-The air leaving the room via inter-zone air movement expressed in kilograms per second.
+The air leaving the room via inter-zone air movement [Unit: kilograms per second].
 
  
 **Relative Pressure**
 
-The pressure within the zone can be either positive or negative with respect to outside of the zone. A positive pressure will occur when there is more air being supplied to the zone than exhausted. A negative pressure will result when there is more air being removed from the zone than supplied. Relative pressure is measured in N/m^2 (also known as "Pascals").
+The pressure within the zone can be either positive or negative with respect to outside of the zone. A positive pressure will occur when there is more air being supplied to the zone than exhausted. A negative pressure will result when there is more air being removed from the zone than supplied [Unit: Newtons per square metre (Pascals)]
 
  
 **Pollutant**
 
-The pollutant level within the zone in parts per million (ppm). The actual pollutant can be anything you choose. The result will include the value assigned to the External Pollutant variable from the Building Summary screen in the Building Simulator application, and the value attributed to the Pollutant Generation (g/h/m^2) variable for the applied internal condition.
+The pollutant level within the zone [Unit: parts per million (ppm)].
+
+The actual pollutant can be anything you choose. The result will include the value assigned to the External Pollutant variable from the Building Summary screen in the Building Simulator application, and the value attributed to the Pollutant Generation (g/h/m^2) variable for the applied internal condition.
 
