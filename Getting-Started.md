@@ -1,5 +1,3 @@
-TAS toolkit allows users to import building and simulation data from TAS into another UI such as Revit or Rhino. 
-
 ##  What you need to get started?
 * TAS (download from software centre) and TBD/TSD file to read from
 
