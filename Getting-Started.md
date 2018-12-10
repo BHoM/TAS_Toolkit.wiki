@@ -12,4 +12,11 @@ Download visual programming script from here:
 * Revit/Dynamo: _put link here_
 * Rhino/Grasshopper: _put link here_
 
+## Pull building geometry using dynamo
+_To be upated_
+![](https://user-images.githubusercontent.com/26113670/47559730-2ba80000-d90e-11e8-944c-626c6239f833.png)
+
+## Pull building geometry using grasshopper
+_To be updated_
+![](https://user-images.githubusercontent.com/43172233/49748477-aac67d00-fc9d-11e8-9aff-57c4ba5b6cc5.png)
 
