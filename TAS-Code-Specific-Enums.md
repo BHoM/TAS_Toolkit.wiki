@@ -5,6 +5,17 @@ In TAS object numbering starts from:
 
 ## Enums for TBD Surface Types
 
+        0 = No Type
+        1 = Internal Wall
+        2 = External Wall
+        `windSpeed = 5,`
+        `windDirection = 6,`
+        `heatingProfile = 7,`
+        `coolingProfile = 8,`
+        `additionProfile = 9,`
+        `removalProfile = 10,`
+        `cloudCover = 11`
+
 "0 - No Type";   
 "1 - Internal Wall";   
 "2 - External Wall";   
@@ -45,7 +56,9 @@ In TAS object numbering starts from:
             ((int)TBD.Profiles.ticHUL);      // Humidity Upper Limit
             ((int)TBD.Profiles.ticHLL);      // Humidity Lower Limit
 
-`tsdBuildingArray`
+## Enums for TSD Building Results
+
+
         `externalHumidity = 1,`
         `externalTemperature = 2,`
         `globalRadiation = 3,`
@@ -58,7 +71,8 @@ In TAS object numbering starts from:
         `removalProfile = 10,`
         `cloudCover = 11`
 
-`tsdZoneArray`
+## Enums for TSD Zone Results
+
         `dryBulbTemp = 1,`
         `MRTemp = 2,`
         `resultantTemp = 3,`
@@ -91,7 +105,8 @@ In TAS object numbering starts from:
         `izamIn = 30,`
         `izamOut = 31`
 
-`TSDSurfaceArray`
+## Enums for TSD Surface Results
+
         `InternalTemperature = 1,`
         `ExternalTemperature = 2,`
         `InternalSolarGain = 3,`
