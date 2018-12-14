@@ -8,9 +8,11 @@
 
 ##  How to load TAS toolkit?
 
-Download visual programming script from here:
-* Revit/Dynamo: _put link here_
-* Rhino/Grasshopper: _put link here_
+Download visual programming script from [here](https://github.com/BHoM/samples/tree/master/TAS_Toolkit):
+* Revit/Dynamo
+* DynamoSandbox
+* Rhino/Grasshopper
+* Excel
 
 ## Pull building geometry using dynamo
 _To be upated_
