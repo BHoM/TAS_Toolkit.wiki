@@ -5,6 +5,8 @@ Tas by EDSL ([https://www.edsl.net/](https://www.edsl.net/)) is a software tool 
 The fundamental approach adopted by Tas is dynamic simulation. This technique traces the thermal state of the building through a series of hourly snapshots, providing the user with a detailed picture of the way the building will perform, not only under extreme design conditions, but throughout a typical year. This approach allows the influences of the numerous thermal processes occurring in the building, their timing, location and interaction, to be properly accounted for. 
 
 These processes are illustrated schematically in Figure 1 which shows the movement of heat in various forms as it is conveyed into, out of and around the building by a variety of heat transfer mechanisms. 
+<img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/TAS_Toolkit_HeatTransfer.png?token=AY52hkHI9iMdRiGdLDtdVeVg8WBpv2HMks5cHXmvwA%3D%3D" hight=360?>   
+Figure 1
 
 Conduction in the fabric of the building is treated dynamically using a method derived from the ASHRAE response factor technique. This efficient computational procedure calculates conductive heat flows at the surfaces of walls and other building elements as functions of the temperature histories at those surfaces. Constructions of up to 12 layers may be treated, where each layer may be composed of an opaque material (e.g. brick), a transparent material (e.g. glass) or a gas (e.g. air). Databases of materials and constructions are available. 
 
