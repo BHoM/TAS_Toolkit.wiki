@@ -19,9 +19,7 @@
 [TAS Specific Enums](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TAS-Code-Specific-Enums)
 
 # Other
- [About TAS](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/About-TAS)
-
-[Updates](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TAS_Toolkit-Repair-script-To-do-list)
+[About TAS](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/About-TAS)
 
 [References](https://github.com/BHoM/TAS_Toolkit/wiki/Refereces)
 
