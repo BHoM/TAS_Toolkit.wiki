@@ -16,7 +16,6 @@ Download visual programming script from [here](https://github.com/BHoM/samples/t
 
 ## Pull TasTBD building elements using dynamo
 <img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/Pull_Dynamo.png?token=AY52hoEWB_7uKvchLi34nSM0s5LXlzjkks5cHYDnwA%3D%3D"  width=820>
-0)
 
 ## Pull TasTBD building elements using grasshopper
 <img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/Pull_GH.png?token=AY52huyUvGf5rizaO7nL3Bz20MRKywOUks5cHYEuwA%3D%3D" width=820>
