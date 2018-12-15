@@ -5,6 +5,8 @@
 
 * UI of your choice e.g. Revit(2018)/Dynamo, Rhino/Grasshopper, Dyamo Core, Excel
 
+* If you planning interact with Revit please [review here](https://github.com/BHoM/Revit_Toolkit/wiki)
+
 
 ##  How to use TAS toolkit?
 
