@@ -1,12 +1,12 @@
 ##  What you need to get started?
-* TAS (download from software centre) and TBD/TSD file to read from
+* Tas EDSL
 
-* Core BHoM components - BHoM, BHoM Engine and BHoM Adapter. (For more about BHoM/installing BHoM see: https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki)
+* Core BHoM components. (For more about BHoM/installing BHoM see: [here](https://github.com/BHoM/TAS_Toolkit/wiki/Refereces)
 
-* UI of your choice e.g. Revit(2018)/Dynamo, Rhino/Grasshopper
+* UI of your choice e.g. Revit(2018)/Dynamo, Rhino/Grasshopper, Dyamo Core, Excel
 
 
-##  How to load TAS toolkit?
+##  How to use TAS toolkit?
 
 Download visual programming script from [here](https://github.com/BHoM/samples/tree/master/TAS_Toolkit):
 * Revit/Dynamo
