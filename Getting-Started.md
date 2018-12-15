@@ -14,11 +14,12 @@ Download visual programming script from [here](https://github.com/BHoM/samples/t
 * Rhino/Grasshopper
 * Excel
 
-## Pull building geometry using dynamo
-_To be upated_
-![](https://user-images.githubusercontent.com/26113670/47559730-2ba80000-d90e-11e8-944c-626c6239f833.png)
+## Pull TasTBD building elements using dynamo
+<img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/Pull_Dynamo.png?token=AY52hoEWB_7uKvchLi34nSM0s5LXlzjkks5cHYDnwA%3D%3D"  width=820>
+0)
 
-## Pull building geometry using grasshopper
-_To be updated_
-![](https://user-images.githubusercontent.com/43172233/49748477-aac67d00-fc9d-11e8-9aff-57c4ba5b6cc5.png)
+## Pull TasTBD building elements using grasshopper
+<img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/Pull_GH.png?token=AY52huyUvGf5rizaO7nL3Bz20MRKywOUks5cHYEuwA%3D%3D" width=820>
 
+## Pull TasTBD building elements using Excel
+![](https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/Pull_Excel.png?token=AY52hu4abMXs43kev2CprWkX6M7CojHAks5cHYE_wA%3D%3D)
