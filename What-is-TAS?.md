@@ -5,7 +5,7 @@ The fundamental approach adopted by Tas is dynamic simulation. This technique tr
 
 These processes are illustrated schematically in Figure 1 which shows the movement of heat in various forms as it is conveyed into, out of and around the building by a variety of heat transfer mechanisms.  
 
-<img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/TAS_Toolkit_HeatTransfer.png?token=AY52hkHI9iMdRiGdLDtdVeVg8WBpv2HMks5cHXmvwA%3D%3D" hight=360?>   
+<img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/Tas_Toolkit/TAS_Toolkit_HeatTransfer.jpg?token=AY52hg36HwOQZ5Bth6biO41sLCOGjCsTks5cIVimwA%3D%3D" hight=360?>   
 
 Figure 1   
 
