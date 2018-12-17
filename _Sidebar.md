@@ -19,7 +19,7 @@
 [TAS Specific Enums](https://github.com/BuroHappoldEngineering/TAS_Toolkit/wiki/TAS-Code-Specific-Enums)
 
 # UI Specific
-[Toolip](https://github.com/BHoM/TAS_Toolkit/wiki/Toolpit)
+[Tooltip](https://github.com/BHoM/TAS_Toolkit/wiki/Toolpit)
 
 [Dynamo](https://github.com/BHoM/TAS_Toolkit/wiki/UI-Dynamo)
 
