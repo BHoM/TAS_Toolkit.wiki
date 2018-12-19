@@ -7,5 +7,4 @@ You will need the following to build TAS_Toolkit:
 - [BHoM_Engine](https://github.com/BHoM/BHoM_Engine)
 - [BHoM_UI](https://github.com/BHoM/BHoM_UI)
 - [BHoM_Adapter](https://github.com/BHoM/BHoM_Adapter)
-- [Socket_Toolkit](https://github.com/BHoM/Socket_Toolkit)
 - [TAS EDSL 9.4.3 or higher](https://www.edsl.net/)
