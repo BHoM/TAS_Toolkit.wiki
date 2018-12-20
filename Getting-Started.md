@@ -3,7 +3,7 @@
 
 * Core BHoM components. For more about BHoM/installing BHoM see: [here](https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki) 
 
-* UI of your choice e.g. Revit(2018)/Dynamo, Rhino/Grasshopper, Dyamo Core, Excel
+* UI of your choice e.g. Revit(2018)/Dynamo, Rhino/Grasshopper, Dynamo Core, Excel
 
 * If you planning interact with Revit please [review here](https://github.com/BHoM/Revit_Toolkit/wiki)
 
