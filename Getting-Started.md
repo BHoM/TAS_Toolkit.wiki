@@ -1,7 +1,7 @@
 ##  What you need to get started?
 * Tas EDSL
 
-* Core BHoM components. For more about BHoM/installing BHoM see: [here] (https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki) 
+* Core BHoM components. (For more about BHoM/installing BHoM see: [here] (https://github.com/BuroHappoldEngineering/BHoM_Documentation/wiki) 
 
 * UI of your choice e.g. Revit(2018)/Dynamo, Rhino/Grasshopper, Dyamo Core, Excel
 
