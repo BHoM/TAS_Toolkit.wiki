@@ -6,6 +6,8 @@
 [Getting Started](Getting-Started)
 
 # TAS Toolkit
+[TAS Object Structure](TAS Object Structure)
+
 [Building Results](Building-Results)
 
 [Zone Results](Zone-Results)
