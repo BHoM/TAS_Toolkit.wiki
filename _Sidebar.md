@@ -6,7 +6,7 @@
 [Getting Started](Getting-Started)
 
 # TAS Toolkit
-[TAS TBD Object Structure](TAS-Object-Structure)
+[TAS TBD Object Structure](TAS-TBD-Object-Structure)
 
 [Building Results](Building-Results)
 
