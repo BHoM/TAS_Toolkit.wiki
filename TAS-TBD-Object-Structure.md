@@ -1,4 +1,6 @@
+![TBD Object Structure](https://user-images.githubusercontent.com/26113670/54345110-48816d80-463a-11e9-97c4-44b57b94d464.png)
 
-![TBD Object Structure](https://user-images.githubusercontent.com/26113670/53994282-d4226800-4129-11e9-9db6-83f69d681c9a.png)
-
-[Full Size Image](https://user-images.githubusercontent.com/26113670/53994282-d4226800-4129-11e9-9db6-83f69d681c9a.png)
+[T3Dstructure](https://user-images.githubusercontent.com/26113670/54345109-48816d80-463a-11e9-83ab-b980dfcd06b6.png)
+[TBDstructure](https://user-images.githubusercontent.com/26113670/54345110-48816d80-463a-11e9-97c4-44b57b94d464.png)
+[TSDstructure](https://user-images.githubusercontent.com/26113670/54345107-48816d80-463a-11e9-8840-01eae630d700.png)
+[TPDstructure](https://user-images.githubusercontent.com/26113670/54345111-48816d80-463a-11e9-944f-25271fab1384.png)
